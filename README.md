@@ -2,6 +2,8 @@
 
 一套 **纯离线** 的期刊 / 会议分区数据库系统：双击 `index.html` 即可使用，无需联网、无需安装、无任何外部依赖。
 
+> **在线版**：https://jiangxiaoxuan0721.github.io/JournalZone/ （每次推送到 main 自动部署）
+
 ![主界面](docs/screenshot-main.png)
 
 搜索与筛选、会议卡片（移动端）、详情弹窗效果：
