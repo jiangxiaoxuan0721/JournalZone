@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JournalZone · 期刊会议分区检索</title>
+<meta name="description" content="离线期刊·会议分区数据库：中科院分区 / 新锐分区 / JCR影响因子 / CCF推荐 一站检索">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236366f1'/%3E%3Cpath d='M8 10.5c2.8-1.6 5.4-1.6 8 0v11c-2.6-1.6-5.2-1.6-8 0zM24 10.5c-2.8-1.6-5.4-1.6-8 0v11c2.6-1.6 5.2-1.6 8 0z' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="7"/><path d="M8 10.5c2.8-1.6 5.4-1.6 8 0v11c-2.6-1.6-5.2-1.6-8 0zM24 10.5c-2.8-1.6-5.4-1.6-8 0v11c2.6-1.6 5.2-1.6 8 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.5-4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cmp" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="7" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="4.5" width="7" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 4v10M8 10l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 15.5v3a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6.5h16M7 12h10M10 17.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 13.5V18a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 18V7a1.5 1.5 0 0 1 1.5-1.5H10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="bg-fx" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 5.5v-.4A1.6 1.6 0 0 0 13.9 3.5H6.1A1.6 1.6 0 0 0 4.5 5.1v7.8a1.6 1.6 0 0 0 1.6 1.6h.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4L2.8 19.5h18.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="16.8" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-rows" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2.4"/><path d="M20.5 20.5l-4.8-4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="bg-fx" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="topbar">
+  <a class="brand" href="#" onclick="return false">
+    <svg class="ic brand-ic"><use href="#i-logo"/></svg>
+    <span class="brand-name">Journal<em>Zone</em></span>
+    <span class="brand-sub">期刊 · 会议分区库</span>
+  </a>
+  <div class="search-wrap" id="searchWrap">
+    <svg class="ic s-ic"><use href="#i-search"/></svg>
+    <input id="qInput" type="text" autocomplete="off" spellcheck="false"
+      placeholder="搜索期刊 / 会议 / ISSN / 中文刊名 …  按 / 聚焦" aria-label="搜索">
+    <button id="qClear" class="ghost-ic" title="清空" hidden><svg class="ic"><use href="#i-x"/></svg></button>
+    <div id="recentList" class="recent" hidden></div>
+  </div>
+  <div class="top-acts">
+    <button id="favBtn" class="tb-btn" title="只看收藏">
+      <svg class="ic"><use href="#i-star"/></svg><span id="favCount" class="bubble">0</span>
+    </button>
+    <button id="themeBtn" class="tb-btn" title="切换主题">
+      <svg class="ic"><use id="themeIc" href="#i-moon"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <h1 class="hero-title">一站式 <b>期刊 · 会议</b> 分区检索</h1>
+  <p class="hero-sub">中科院分区 · 新锐分区 · JCR 影响因子 · CCF 推荐 · T1–T3 —— 五大体系，一体打通</p>
+  <div class="stat-row" id="statRow"></div>
+</section>
+
+<div class="layout">
+
+<aside class="sidebar" id="sidebar" aria-label="筛选器">
+  <div class="side-head">
+    <span><svg class="ic"><use href="#i-filter"/></svg> 筛选器</span>
+    <button id="resetBtn" class="mini-btn">重置</button>
+  </div>
+
+  <details open><summary>类型与来源</summary>
+    <div class="body">
+      <div class="chips" id="kindChips">
+        <button class="chip on" data-kind="all">全部</button>
+        <button class="chip" data-kind="J">期刊</button>
+        <button class="chip" data-kind="C">会议</button>
+      </div>
+      <div class="cap">已入选的排名体系</div>
+      <div class="check-col" id="srcChecks">
+        <label><input type="checkbox" data-src="ca">中科院分区 2025</label>
+        <label><input type="checkbox" data-src="jc">JCR 收录 2025</label>
+        <label><input type="checkbox" data-src="xr">新锐分区 2026</label>
+        <label><input type="checkbox" data-src="cf">CCF 推荐 2026</label>
+        <label><input type="checkbox" data-src="t">CCF T1–T3 分级</label>
+      </div>
+    </div>
+  </details>
+
+  <details open><summary>中科院分区 2025</summary>
+    <div class="body">
+      <div class="chips" id="cazChips">
+        <button class="chip z1" data-caz="1">1 区</button>
+        <button class="chip z2" data-caz="2">2 区</button>
+        <button class="chip z3" data-caz="3">3 区</button>
+        <button class="chip z4" data-caz="4">4 区</button>
+      </div>
+      <label class="switch-row"><input type="checkbox" id="casTopChk">仅 Top 期刊</label>
+      <label class="switch-row warn-row"><input type="checkbox" id="warnChk">仅预警期刊</label>
+    </div>
+  </details>
+
+  <details open><summary>新锐分区 2026</summary>
+    <div class="body">
+      <div class="chips" id="xrzChips">
+        <button class="chip xz1" data-xrz="1">1 区</button>
+        <button class="chip xz2" data-xrz="2">2 区</button>
+        <button class="chip xz3" data-xrz="3">3 区</button>
+        <button class="chip xz4" data-xrz="4">4 区</button>
+      </div>
+      <label class="switch-row"><input type="checkbox" id="xrTopChk">仅 Top 期刊</label>
+    </div>
+  </details>
+
+  <details open><summary>JCR 2025</summary>
+    <div class="body">
+      <div class="chips" id="jqChips">
+        <button class="chip jq1" data-jq="1">Q1</button>
+        <button class="chip jq2" data-jq="2">Q2</button>
+        <button class="chip jq3" data-jq="3">Q3</button>
+        <button class="chip jq4" data-jq="4">Q4</button>
+      </div>
+      <div class="range-row">
+        <span>IF</span>
+        <input id="ifMin" type="number" min="0" step="0.5" placeholder="最低">
+        <i>–</i>
+        <input id="ifMax" type="number" min="0" step="0.5" placeholder="最高">
+      </div>
+    </div>
+  </details>
+
+  <details open><summary>CCF 推荐 2026</summary>
+    <div class="body">
+      <div class="chips" id="ccfrChips">
+        <button class="chip ca" data-ccfr="A">A 类</button>
+        <button class="chip cb" data-ccfr="B">B 类</button>
+        <button class="chip cc" data-ccfr="C">C 类</button>
+      </div>
+      <select id="ccfFieldSel" class="sel" aria-label="CCF 领域">
+        <option value="">全部领域</option>
+      </select>
+    </div>
+  </details>
+
+  <details><summary>学科大类</summary>
+    <div class="body">
+      <select id="majorSel" class="sel" aria-label="学科大类">
+        <option value="">全部大类</option>
+      </select>
+    </div>
+  </details>
+
+  <details><summary>收录与开放获取</summary>
+    <div class="body">
+      <div class="cap">Web of Science 收录</div>
+      <div class="chips" id="wosChips">
+        <button class="chip" data-wos="SCIE">SCIE</button>
+        <button class="chip" data-wos="SSCI">SSCI</button>
+        <button class="chip" data-wos="AHCI">AHCI</button>
+        <button class="chip" data-wos="ESCI">ESCI</button>
+      </div>
+      <div class="cap">开放获取</div>
+      <div class="chips" id="oaChips">
+        <button class="chip on" data-oa="any">不限</button>
+        <button class="chip" data-oa="oa">OA</button>
+        <button class="chip" data-oa="noa">非 OA</button>
+      </div>
+    </div>
+  </details>
+</aside>
+
+<main class="main" id="main">
+  <details class="dash" id="dash">
+    <summary><svg class="ic"><use href="#i-grid"/></svg> 数据总览<span class="dash-tip">五大排名体系分布图表，点击展开</span></summary>
+    <div class="dash-body" id="dashBody"></div>
+  </details>
+
+  <div class="toolbar" id="toolbar">
+    <button id="filterBtn" class="tb-btn m-only" title="筛选器">
+      <svg class="ic"><use href="#i-filter"/></svg>
+    </button>
+    <div class="result-info" id="resultInfo">正在加载…</div>
+    <div class="tool-acts">
+      <select id="sortSel" class="sel" aria-label="排序方式">
+        <option value="smart">综合排序</option>
+        <option value="cas">中科院分区</option>
+        <option value="xr">新锐分区</option>
+        <option value="if">影响因子</option>
+        <option value="name">名称 A–Z</option>
+      </select>
+      <button id="luckyBtn" class="tb-btn" title="随便看一本高分期刊">
+        <svg class="ic"><use href="#i-dice"/></svg><span class="tb-txt">手气</span>
+      </button>
+      <button id="densityBtn" class="tb-btn" title="切换视图">
+        <svg class="ic"><use id="densityIc" href="#i-rows"/></svg>
+      </button>
+      <button id="exportBtn" class="tb-btn" title="导出当前结果 CSV">
+        <svg class="ic"><use href="#i-export"/></svg><span class="tb-txt">导出</span>
+      </button>
+    </div>
+    <div class="active-chips" id="activeChips"></div>
+  </div>
+
+  <div id="grid" class="grid" role="list"></div>
+  <div id="sentinel" aria-hidden="true"></div>
+
+  <div id="empty" class="empty" hidden>
+    <svg class="ic empty-ic"><use href="#i-find"/></svg>
+    <h3>没有找到匹配的结果</h3>
+    <p>试试更短的关键词，或放宽筛选条件</p>
+    <button id="emptyClear" class="btn-primary">清除全部条件</button>
+  </div>
+</main>
+
+</div>
+
+<footer class="foot" id="foot"></footer>
+
+<div id="cmpTray" hidden></div>
+<div id="overlay" class="overlay" hidden></div>
+<div id="toastBox" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
+
